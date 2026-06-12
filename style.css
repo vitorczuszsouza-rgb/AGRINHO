@@ -1,0 +1,87 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Tema padrão */
+body {
+    background-color: #e0f7fa;
+    color: #004d40;
+    transition: background-color 0.5s, color 0.5s;
+}
+
+header {
+    text-align: center;
+    padding: 2rem;
+    background-color: #00796b;
+    color: #fff;
+}
+
+header button {
+    padding: 0.5rem 1rem;
+    margin-top: 1rem;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #004d40;
+    color: #fff;
+    transition: background-color 0.3s;
+}
+
+header button:hover {
+    background-color: #00251a;
+}
+
+main {
+    padding: 2rem;
+    text-align: center;
+}
+
+.images {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.images img {
+    width: 250px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.images img:hover {
+    transform: scale(1.1);
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #004d40;
+    color: #fff;
+}
+
+/* Tema escuro (toggle via JS) */
+body.dark {
+    background-color: #263238;
+    color: #cfd8dc;
+}
+
+body.dark header {
+    background-color: #37474f;
+}
+
+body.dark header button {
+    background-color: #607d8b;
+    color: #263238;
+}
+
+body.dark footer {
+    background-color: #37474f;
+}
